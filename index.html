@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ 
+<title>Copper Owl Software</title>
+<link rel="stylesheet" href="styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+  <div class="header-wrap"></div>
+  <img src="images/copperowlsoftwarelogo.png" alt="Logo" class="logo-left">
+  <div class="brand"><h1>Copper <span>Owl</span> Software</h1></div>
+  <nav aria-label="Main">
+    <button data-view="home">Home</button>
+    <button data-view="gallery">Gallery</button>
+    <button data-view="about">About the company</button>
+    <button data-view="contact">Contact us</button>
+  </nav>
+</header>
+
+<main>
+  <section class="view" id="home">
+    <div class="hero">
+      <div id="lamp">
+        <svg id="lampSvg" viewBox="0 0 400 250" aria-label="A hanging light bulb with a pull chain">
+          <defs>
+            <radialGradient id="glowG" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#ffd9a8" stop-opacity=".6"/>
+              <stop offset=".5" stop-color="#cf8458" stop-opacity=".22"/>
+              <stop offset="1" stop-color="#cf8458" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="bulbG" cx="50%" cy="55%" r="55%">
+              <stop offset="0" stop-color="#fff4de"/>
+              <stop offset=".6" stop-color="#ffc98f"/>
+              <stop offset="1" stop-color="#cf8458"/>
+            </radialGradient>
+          </defs>
+          <circle class="glow" cx="200" cy="128" r="170" fill="url(#glowG)"/>
+          <rect x="130" y="0" width="150" height="7" rx="3" fill="#4a3278"/>
+          <line x1="200" y1="7" x2="200" y2="62" stroke="#a994d3" stroke-width="2.5"/>
+          <rect x="184" y="62" width="32" height="28" rx="6" fill="#2d1950" stroke="#a994d3" stroke-width="1.5"/>
+          <line x1="186" y1="71" x2="214" y2="71" stroke="#4a3278" stroke-width="2"/>
+          <line x1="186" y1="79" x2="214" y2="79" stroke="#4a3278" stroke-width="2"/>
+          <path class="glass" d="M187 90 C187 102 164 106 164 130 A36 36 0 0 0 236 130 C236 106 213 102 213 90 Z" fill="rgba(169,148,211,.1)" stroke="#a994d3" stroke-width="2"/>
+          <path d="M192 152 L192 126 Q196 116 200 126 Q204 116 208 126 L208 152" fill="none" stroke="#7d5bc4" stroke-width="2" stroke-linecap="round"/>
+          <path class="bulb-on" d="M187 90 C187 102 164 106 164 130 A36 36 0 0 0 236 130 C236 106 213 102 213 90 Z" fill="url(#bulbG)"/>
+          <path class="bulb-on" d="M192 152 L192 126 Q196 116 200 126 Q204 116 208 126 L208 152" fill="none" stroke="#fff8ea" stroke-width="2.5" stroke-linecap="round"/>
+          <line id="chain" x1="268" y1="7" x2="268" y2="152" stroke="#c9a98a" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 5.5"/>
+          <g id="handle" role="button" tabindex="0" aria-pressed="false" aria-label="Pull chain. Drag down to turn the light on or off, or press Enter.">
+            <g id="pull">
+              <circle cx="268" cy="165" r="26" fill="transparent"/>
+              <line x1="268" y1="150" x2="268" y2="158" stroke="#c9a98a" stroke-width="3"/>
+              <circle class="grip" cx="268" cy="166" r="9" fill="#cf8458" stroke="#f0b27f" stroke-width="2"/>
+            </g>
+          </g>
+        </svg>
+        <p class="hint">Pull the chain down to turn on the light.</p>
+      </div>
+      <h2>Thoughtfully engineered. Creatively imagined.</h2>
+      <p>Copper Owl Software crafting high-utility productivity tools and playful, interactive desktop apps.</p>
+      <button class="btn" data-view="gallery">See our work</button>
+    </div>
+    <div class="facts">
+      <div class="fact"><h3>Productivity</h3><p class="muted">Productivity tools that help you get more done with less effort.</p></div>
+      <div class="fact"><h3>Interactive</h3><p class="muted">Interactive desktop apps that make data exploration intuitive.</p></div>
+      <div class="fact"><h3>Internal tools</h3><p class="muted">Fast, focused apps your team will actually open.</p></div>
+    </div>
+  </section>
+
+  <section class="view" id="gallery">
+    <h2>Gallery</h2>
+    <p class="muted">Select a project to read more.</p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="view" id="about">
+    <h2>About the company</h2>
+    <p>Copper Owl Software is an independent software studio built around curiosity, creativity, and the belief that technology should make life a little easier.
+
+We design and develop practical software, interactive desktop applications, and creative digital tools. Our projects begin with a simple question: "Is there a better way to do this?
+
+We believe good software doesn't need to be complicated. It should be intuitive, thoughtfully designed, accessible, and built with purpose.
+
+From the first sketch to the final line of code, we approach every project with a willingness to experiment, learn, and improve.
+
+"Small studio. Big ideas. Thoughtful software."</p>
+    <div class="cols">
+      <div class="panel">
+        <h3>Our philosophy</h3>
+        <ul>
+          <li>Curiosity drives innovation.</li>
+          <li>Simplicity makes technology approachable.</li>
+          <li>Every detail deserves thoughtful consideration.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Our specialties</h3>
+        <ul>
+          <li>Desktop applications and utilities</li>
+          <li>Creative software and interactive experiences</li>
+          <li>Productivity tools and digital solutions</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  
+<section class="view" id="contact">
+
+  <h1>
+    <span class="bulb-icon">💡</span>
+    Let's spark an idea.
+  </h1>
+
+  <p class="muted">
+    Have something in mind? We're listening.
+  </p>
+
+  <div class="contact-card">
+
+    <form id="form" novalidate>
+
+      <label>
+        Name
+        <input id="name" name="name"
+          autocomplete="name" required>
+      </label>
+
+      <label>
+        Email
+        <input id="email" name="email"
+          type="email" autocomplete="email" required>
+      </label>
+
+      <label>
+        Message
+        <textarea id="msg" name="message" required></textarea>
+      </label>
+<label class="age-confirm">
+  <input
+    type="checkbox"
+    id="ageConfirm"
+    name="age_confirm"
+    required
+  >
+  I confirm that I am 18 years of age or older.
+</label>
+      <div>
+        <button class="btn" type="submit">
+          Send message
+        </button>
+      </div>
+
+      <p id="status" role="status"></p>
+
+    </form>
+
+    <p class="contact-tagline">
+      <i>Every great idea starts somewhere.</i>
+    </p>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>&copy; <span id="yr"></span> Copper Owl Software</footer>
+
+<dialog id="dlg">
+  <div id="dlgArt"></div>
+  <div class="in">
+    <h3 id="dlgTitle"></h3>
+    <p id="dlgText"></p>
+    <button class="btn" id="dlgClose">Close</button>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
